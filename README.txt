@@ -9,7 +9,7 @@ Open index.html in a web browser.
 Contact details currently included:
 - WhatsApp: +234 902 783 5342
 - Instagram: @k9dynasty.ng
-- Location: Benin City & Ekpoma, Edo State, Nigeria
+- Location: Benin City and Ekpoma, Edo State, Nigeria
 
 Appointment form:
 The form opens WhatsApp with a pre-filled enquiry. It does not store submissions or confirm appointments automatically.
