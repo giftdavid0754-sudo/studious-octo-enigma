@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="K9 Dynasty offers puppy foundation guidance and basic obedience training enquiries in Benin City, Edo State.">
+  <title>K9 Dynasty | Dog Training & Canine Obedience</title>
+  <style>
+    :root{--bg:#0d0d0d;--panel:#171717;--gold:#d6ad55;--gold2:#f1d58d;--text:#f7f4ed;--muted:#b8b2a5;--line:#35312a}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(13,13,13,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:900;letter-spacing:2px;font-size:1.18rem}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:22px;align-items:center;font-size:.92rem;color:var(--muted)}
+    .navlinks a:hover{color:var(--gold2)} .menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;border-radius:8px}
+    .hero{padding:82px 0 72px;background:radial-gradient(ellipse at 80% 25%,rgba(214,173,85,.16),transparent 45%),linear-gradient(135deg,#101010,#17140e)}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:42px}
+    .eyebrow{color:var(--gold2);font-size:.78rem;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+    h1{font-size:clamp(2.7rem,7vw,5.6rem);line-height:.98;letter-spacing:-3px;margin:15px 0 22px}
+    h1 span{color:var(--gold)} .lead{color:var(--muted);font-size:1.1rem;max-width:590px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:9px;font-weight:800;border:1px solid var(--gold);transition:.2s}
+    .btn.primary{background:var(--gold);color:#17130a}.btn.secondary{color:var(--gold2)}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .emblem{aspect-ratio:1/1;max-width:390px;margin:auto;border:1px solid #80652f;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#302516 0,#17130d 58%,#0d0d0d 72%);box-shadow:0 0 70px #d6ad5522}
+    .emblem-inner{width:76%;height:76%;border:2px solid var(--gold);clip-path:polygon(50% 0,94% 16%,88% 72%,50% 100%,12% 72%,6% 16%);display:grid;place-items:center;text-align:center;padding:20px}
+    .dogmark{font-size:clamp(4rem,10vw,7rem);line-height:1}.emblem strong{color:var(--gold2);letter-spacing:3px;font-size:1.2rem}
+    section{padding:76px 0}.section-head{text-align:center;margin:0 auto 38px;max-width:680px}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:8px 0 12px}.section-head p,.muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:23px}
+    .card .icon{font-size:1.8rem}.card h3{margin:10px 0 6px}.card p{color:var(--muted);margin:0;font-size:.95rem}
+    .price{color:var(--gold2);font-size:1.7rem;font-weight:900;margin:10px 0}.small{font-size:.8rem;color:var(--muted)}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    .about-box{padding:30px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#1c1a15,#121212)}
+    .checks{padding:0;list-style:none}.checks li{margin:10px 0;color:var(--muted)}.checks li:before{content:"✓";color:var(--gold);font-weight:900;margin-right:10px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .gallery figure{margin:0;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:#191919}
+    .gallery .photo{height:190px;display:grid;place-items:center;background:linear-gradient(135deg,#302516,#111);font-size:3.5rem}
+    .gallery figcaption{padding:12px;color:var(--muted);font-size:.88rem}
+    .notice{border-left:3px solid var(--gold);background:#1a1711;padding:17px 20px;border-radius:0 10px 10px 0;color:var(--muted);font-size:.92rem}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px}
+    form{display:grid;gap:13px}.field{display:grid;gap:6px}label{font-size:.9rem;color:var(--muted)}
+    input,select,textarea{width:100%;padding:13px 14px;border-radius:9px;border:1px solid var(--line);background:#101010;color:var(--text);font:inherit}
+    input:focus,select:focus,textarea:focus{outline:2px solid #9c7939;border-color:var(--gold)}textarea{min-height:105px;resize:vertical}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+    .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.gold{color:var(--gold2)}
+    @media(max-width:760px){.hero{padding:58px 0}.hero-grid,.about,.contact-grid{grid-template-columns:1fr}.emblem{max-width:270px}.cards{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.navlinks{display:none;position:absolute;top:71px;left:0;right:0;background:#111;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}}
+    @media(max-width:480px){.cards,.gallery{grid-template-columns:1fr}.gallery .photo{height:170px}h1{letter-spacing:-1.5px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">K9 <span>DYNASTY</span></a>
+    <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <div class="navlinks" id="navlinks">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#prices">Prices</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Benin City · Edo State</div>
+        <h1>Better habits.<br><span>Stronger bonds.</span></h1>
+        <p class="lead">Puppy foundation guidance and basic obedience support, with training planned around your dog's age, wellbeing and individual needs.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Request an appointment</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://wa.me/2349027835342?text=Hello%20K9%20Dynasty%2C%20I%27d%20like%20to%20ask%20about%20dog%20training.">Chat on WhatsApp</a>
+        </div>
+      </div>
+      <div class="emblem" aria-label="K9 Dynasty brand emblem">
+        <div class="emblem-inner"><div><div class="dogmark">🐕</div><strong>K9 DYNASTY</strong><div class="small">CANINE OBEDIENCE</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <div class="eyebrow">Who we are</div>
+        <h2>Training built on patience and trust.</h2>
+        <p class="muted">K9 Dynasty is a home-service dog-training initiative in Benin City, focused on helping owners build everyday skills with their dogs through calm, reward-based practice.</p>
+        <p class="muted">We believe owners are an important part of every dog's learning journey. Sessions include guidance so families can continue practising safely at home.</p>
+      </div>
+      <div class="about-box">
+        <h3 class="gold">Our approach</h3>
+        <ul class="checks">
+          <li>Short, age-appropriate learning sessions</li>
+          <li>Reward-based, humane methods</li>
+          <li>Clear goals agreed with the owner</li>
+          <li>Owner participation and progress notes</li>
+          <li>Respect for each dog's health and comfort</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we offer</div><h2>Our services</h2><p>Start with everyday foundations that help dogs and their people understand one another.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">🐾</div><h3>Puppy foundations</h3><p>Name recognition, sit, come, gentle handling and early home routines.</p></article>
+        <article class="card"><div class="icon">🦮</div><h3>Basic obedience</h3><p>Beginner practice for sit, down, wait, recall and comfortable leash manners.</p></article>
+        <article class="card"><div class="icon">🏡</div><h3>Toilet routine guidance</h3><p>Help owners build a consistent toilet schedule and reward the right habits.</p></article>
+        <article class="card"><div class="icon">🧸</div><h3>Puppy manners</h3><p>Positive ways to redirect chewing, reduce jumping and encourage calm greetings.</p></article>
+        <article class="card"><div class="icon">🐶</div><h3>Socialisation guidance</h3><p>Age-appropriate, safe introductions to everyday sights, sounds and experiences.</p></article>
+        <article class="card"><div class="icon">🤝</div><h3>Owner coaching</h3><p>Practical guidance so owners can reinforce learned skills between sessions.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Launch offers</div><h2>Introductory prices</h2><p>Initial guide prices for beginner-level puppy and obedience support. A brief discussion is needed before confirming suitability.</p></div>
+      <div class="cards">
+        <article class="card"><h3>Puppy foundation session</h3><div class="price">₦5,000</div><p>One introductory session with the owner present.</p></article>
+        <article class="card"><h3>Basic obedience session</h3><div class="price">₦5,000</div><p>One session focused on an agreed beginner skill.</p></article>
+        <article class="card"><h3>Owner coaching</h3><div class="price">₦3,000</div><p>Guidance for practising everyday skills at home.</p></article>
+        <article class="card"><h3>4-session puppy package</h3><div class="price">₦18,000</div><p>Four scheduled foundation sessions.</p></article>
+        <article class="card"><h3>6-session foundation package</h3><div class="price">₦27,000</div><p>Six sessions with progress check-ins.</p></article>
+        <article class="card"><h3>Home visit</h3><div class="price">By quote</div><p>Transport cost is discussed separately based on the area.</p></article>
+      </div>
+      <p class="small" style="text-align:center;margin-top:18px">Prices are introductory estimates, not a confirmed local market tariff. Final quote depends on location, dog needs and session plan.</p>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Our journey</div><h2>Training gallery</h2><p>Real client photos and progress stories will appear here with the owner's permission.</p></div>
+      <div class="gallery">
+        <figure><div class="photo">🐕</div><figcaption>Puppy foundation — photos coming soon</figcaption></figure>
+        <figure><div class="photo">🦮</div><figcaption>Leash practice — photos coming soon</figcaption></figure>
+        <figure><div class="photo">🐾</div><figcaption>Learning everyday manners — photos coming soon</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Get in touch</div><h2>Request an appointment</h2><p>Tell us a little about your dog. The form opens a pre-filled WhatsApp message so you can send your enquiry.</p></div>
+      <div class="contact-grid">
+        <div class="card">
+          <h3 class="gold">K9 Dynasty</h3>
+          <p class="muted">Home-service enquiries in Benin City, Edo State.</p>
+          <p>📍 Benin City, Edo State, Nigeria</p>
+          <p>📱 +234 902 783 5342</p>
+          <p>📸 <a class="gold" href="https://www.instagram.com/k9dynasty.ng/" target="_blank" rel="noopener">@k9dynasty.ng</a></p>
+          <div class="actions">
+            <a class="btn primary" target="_blank" rel="noopener" href="https://wa.me/2349027835342?text=Hello%20K9%20Dynasty%2C%20I%27d%20like%20to%20make%20an%20enquiry.">WhatsApp us</a>
+            <a class="btn secondary" target="_blank" rel="noopener" href="https://www.instagram.com/k9dynasty.ng/">Instagram</a>
+          </div>
+        </div>
+        <div class="card">
+          <form id="bookingForm">
+            <div class="field"><label for="owner">Owner's first name</label><input id="owner" name="owner" required placeholder="Your first name"></div>
+            <div class="field"><label for="dog">Dog's name</label><input id="dog" name="dog" required placeholder="Your dog's name"></div>
+            <div class="field"><label for="breed">Breed</label><input id="breed" name="breed" placeholder="e.g. German Shepherd"></div>
+            <div class="field"><label for="age">Dog's age</label><input id="age" name="age" placeholder="e.g. 10 weeks"></div>
+            <div class="field"><label for="service">Service you're interested in</label>
+              <select id="service" name="service"><option>Puppy foundation</option><option>Basic obedience</option><option>Toilet routine guidance</option><option>Puppy manners</option><option>Owner coaching</option><option>Not sure yet</option></select>
+            </div>
+            <div class="field"><label for="area">Your area in Benin City</label><input id="area" name="area" placeholder="e.g. Ugbowo"></div>
+            <div class="field"><label for="notes">Anything else we should know?</label><textarea id="notes" name="notes" placeholder="Tell us about your dog's training needs"></textarea></div>
+            <button class="btn primary" type="submit">Send appointment enquiry</button>
+            <p class="small">This is an enquiry, not a confirmed booking. We'll discuss suitability, availability and transport before confirming.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap notice"><strong class="gold">A note about your dog's wellbeing:</strong> K9 Dynasty focuses on beginner-level, reward-based foundations. Training is not a substitute for veterinary care. Outdoor activities depend on veterinary vaccination guidance. We do not offer attack, protection or aggression-rehabilitation training. Owners remain present and involved in sessions.</div>
+  </section>
+</main>
+
+<footer><div class="wrap foot"><div><strong>K9 <span class="gold">DYNASTY</span></strong><br><span>Building Better Dogs. Strengthening Better Bonds.</span></div><div>© <span id="year"></span> K9 Dynasty · Benin City, Nigeria</div></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  document.getElementById('bookingForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    const d=new FormData(this);
+    const msg=[
+      "Hello K9 Dynasty, I'd like to make an appointment enquiry.",
+      "Owner: "+d.get('owner'),
+      "Dog's name: "+d.get('dog'),
+      "Breed: "+(d.get('breed')||"Not provided"),
+      "Age: "+(d.get('age')||"Not provided"),
+      "Service: "+d.get('service'),
+      "Area: "+(d.get('area')||"Not provided"),
+      "Notes: "+(d.get('notes')||"None")
+    ].join("\n");
+    window.open("https://wa.me/2349027835342?text="+encodeURIComponent(msg),"_blank","noopener");
+  });
+</script>
+</body>
+</html>
